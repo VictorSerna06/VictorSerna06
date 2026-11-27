@@ -1,6 +1,6 @@
 # ¡Bienvenido a mi perfil de GitHub!
 
-Soy **desarrollador de software Jr** con enfoque en **sistemas web** y sólidos conocimientos en **desarrollo móvil Android**.  
+Soy **Desarrollador Full Stack** con enfoque en **sistemas web** y sólidos conocimientos en **desarrollo móvil Android**.  
 Mi principal lenguaje es **Java** y cuento experiencia participando en el ciclo completo de vida del desarrollo: desde el análisis de requerimientos hasta el despliegue.
 
 ## Stack Tecnológico:
